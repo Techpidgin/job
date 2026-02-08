@@ -289,10 +289,6 @@ export const concepts: Concept[] = [
                compile     unit/lint          canary or blue-green`,
     summary: ["Build → Test → Artifact → Deploy (staging then prod).", "Gate deployments on tests and optional approval.", "Know how to explain a failed pipeline to a developer (which stage failed, logs, next step)."],
     related: ["trunk-vs-gitflow", "deployment-strategies"],
-    ascii: `  Stage order:  Build → Test → Publish → Deploy
-  Fail fast:   If test fails, later stages don't run
-  Gates:       Manual approval before prod (optional)
-  Logs:        Each job has logs; link developer to failed job + line`,
     errorHandling: [
       "Build failed → dependency/compile error; link to job logs and line number.",
       "Test failed → fix tests or code; never skip tests to unblock deploy.",
