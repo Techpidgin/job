@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0d0d0f;
+  --bg-card: #16161a;
+  --text: #fafafa;
+  --muted: #71717a;
+  --border: #2a2a2e;
+  --accent-cyan: #22d3ee;
+  --accent-green: #4ade80;
+  --accent-amber: #fbbf24;
+  --accent-violet: #a78bfa;
+  --accent-rose: #fb7185;
+  --accent-blue: #60a5fa;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-space-mono), monospace;
+}
+
+/* ASCII / code blocks */
+.ascii-diagram {
+  font-family: var(--font-space-mono), monospace;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--accent-cyan);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+/* Prose highlights */
+.prose strong { color: var(--accent-amber); }
+.prose a { color: var(--accent-cyan); text-decoration: underline; }
+.prose code { color: var(--accent-violet); background: var(--bg-card); padding: 0.15em 0.4em; border-radius: 0.25rem; font-size: 0.9em; }
